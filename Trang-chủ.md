@@ -1,0 +1,3 @@
+Chào mừng anh em đến với Uismine.vn wiki!
+
+Đây là nơi anh em đăng thảo luận và góp ý cho server phát triển.
