@@ -1,1 +1,1 @@
-Welcome to the Uismine.vn wiki!
+Chào mừng bạn đến với Uismine.vn wiki!
