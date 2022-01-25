@@ -1,9 +1,9 @@
 ## Uismine
 - [**Home**](https://github.com/tuanhp0/Uismine.vn/wiki)
 - [**Luật**](https://github.com/tuanhp0/Uismine.vn/wiki/Frequently-Asked-Questions)
-- [**Ip máy chủ**](https://github.com/tuanhp0/Uismine.vn/wiki/How-Towny-Works) - Comprehensive guide for admins & players.
-- [**Video Uismine**](https://github.com/tuanhp0/Uismine.vn) - Watch and learn with Major Graft.
-- [**Facbook**](https://github.com/tuanhp0/Uismine.vn/wiki/TownyAPI) - Guide for plugin developers.
+- [**Ip máy chủ**](https://github.com/tuanhp0/Uismine.vn/wiki/How-Towny-Works) - Thông tin, cách đăng nhập vào server.
+- [**Video Uismine**](https://github.com/tuanhp0/Uismine.vn) - Xem các clip, video về server.
+- [**Facbook**](https://github.com/tuanhp0/Uismine.vn/wiki/TownyAPI) - Group giúp anh em kết bạn, thảo luận, hỗ trợ trên Facebook.
 - [**Discord**](https://github.com/tuanhp0/Uismine.vn) - Tham gia với các Quản trị viên Uismine, Nhà phát triển Server, Người thử nghiệm khác. Nơi để gặp Hỗ trợ, Thảo luận chung cùng anh em.
 
 ---
