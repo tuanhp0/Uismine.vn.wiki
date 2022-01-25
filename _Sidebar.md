@@ -22,7 +22,7 @@
   - [**Báo cáo lỗi**](https://github.com/tuanhp0/Uismine.vn/issues/new?assignees=&labels=&template=bug_report.md&title=)
   - [**Yêu cầu tính năng**](https://github.com/tuanhp0/Uismine.vn/issues/new?assignees=&labels=&template=feature_request.md&title=Suggestion%3A+)
   - [**Đặt câu hỏi**](https://github.com/tuanhp0/Uismine.vn/discussions/new?category=Q-A)
-- [**Nhà tài trợ**](https://github.com/tuanhp0/Uismine.vn) - Support your developer.
+- [**Nhà tài trợ**](https://github.com/tuanhp0/Uismine.vn) - Hỗ trợ nhà phát triển server.
   - [**Đặc quyền nhà tài trợ**](https://github.com/tuanhp0/Uismine.vn/wiki/Sponsor-Perks)
 ---
 
