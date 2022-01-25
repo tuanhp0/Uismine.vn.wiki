@@ -1,1 +1,0 @@
-Đôi điều về server
